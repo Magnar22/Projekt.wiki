@@ -1,0 +1,1 @@
+Lisasime programmi ära jagamise ja korrutamise. Alustasime ka GUI tegemist ja raskuastme lisamist. Järgmisel nädalal proovime GUI täiesti valmis saada ja raskusastme ka, ehk üritame programmi täielikult valmis saada. Hästi läks, et saime ühe eesmärkidest edukalt tehtud ja teisi jõudsime alustada.
