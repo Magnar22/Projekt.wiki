@@ -1,0 +1,1 @@
+Saime programmile edukalt Gui lisatud ning üritasime ka uut raskuastet lisada. Peamiseks probleemiks oligi raskusastme lisamine ja sellega on veel vaja tegeleda. Muidu läks kõik hästi.
